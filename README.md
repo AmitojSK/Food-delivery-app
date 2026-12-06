@@ -13,7 +13,6 @@ The interesting parts are not the CRUD — they are the transactional outbox/inb
 | Customer app | https://food-delivery-ui-n8c3.onrender.com |
 | Restaurant partner app | https://partner-app-65z2.onrender.com |
 | Delivery partner app | https://delivery-app-csdw.onrender.com |
-| API gateway | https://api-gateway-3nle.onrender.com |
 
 > **Cold starts.** Every service runs on Render's free tier, which spins instances down after 15 minutes of inactivity. The first request after an idle period can take 60–90 seconds, and a request routed through the gateway to a sleeping backend will surface as a `502`. Run `scripts/warm-up.ps1` (Windows) or `scripts/warm-up.sh` a few minutes beforehand to wake everything in parallel.
 
@@ -237,11 +236,3 @@ Dependabot tracks all four ecosystems (Maven, npm, Docker, Actions).
 ## Project status
 
 **Working end to end:** authentication and RBAC, Google/GitHub social sign-in, restaurant and menu management, cart and checkout, the Kafka order-to-delivery workflow with outbox/inbox and idempotency, **real-time order/delivery status over SSE plus a live driver-location map**, Redis caching and rate limiting, timeouts + circuit breakers on the synchronous validation calls, **OpenTelemetry tracing/metrics/logs to Grafana Cloud**, and **image-based CI/CD through to a live multi-cloud deployment**.
-
-**Known gaps, deliberately tracked rather than hidden:**
-
-- Kafka on the VPS uses **`SASL_PLAINTEXT`** — authenticated, but **not encrypted**. `SASL_SSL` with a truststore, plus topic ACLs, is the next hardening step.
-- JWTs use a shared symmetric secret; asymmetric signing (RS256/ES256), so only `user-service` holds the private key — plus refresh tokens and a revocation list — is the intended end state.
-- **Container hardening** — non-root users, read-only filesystems — is not yet applied (images are SHA-tagged and Trivy-scanned, but not hardened).
-- The Trivy image/dependency scan is currently **non-blocking** (reports to the Security tab) pending a first severity-gating triage.
-- Frontend test coverage is limited to the API client layer; there are no end-to-end tests across the three applications.
