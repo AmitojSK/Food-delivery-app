@@ -8,15 +8,15 @@ The interesting parts are not the CRUD — they are the transactional outbox/inb
 
 ## Live demo
 
-| Application | URL |
-|---|---|
-| Customer app | https://food-delivery-ui-n8c3.onrender.com |
-| Restaurant partner app | https://partner-app-65z2.onrender.com |
-| Delivery partner app | https://delivery-app-csdw.onrender.com |
+| Application | URL | Login |
+|---|---|---|
+| Customer app | https://food-delivery-ui-n8c3.onrender.com | Register fresh, or **Continue with Google / GitHub** |
+| Restaurant partner app | https://partner-app-65z2.onrender.com | `owner@fooddelivery.local` / `bWDCvd0ORVbEU51qug22` |
+| Delivery partner app | https://delivery-app-csdw.onrender.com | `driver@fooddelivery.local` / `m1BPrb6ZTT5DlE7A01pe` |
 
 > **Cold starts.** Every service runs on Render's free tier, which spins instances down after 15 minutes of inactivity. The first request after an idle period can take 60–90 seconds, and a request routed through the gateway to a sleeping backend will surface as a `502`. Run `scripts/warm-up.ps1` (Windows) or `scripts/warm-up.sh` a few minutes beforehand to wake everything in parallel.
 
-Demo accounts for the restaurant-owner and delivery-partner roles are available on request — they are deliberately not published here, since anyone could otherwise mutate the demo data.
+Open the three apps side by side. To see the full order-to-delivery flow, order from **Spice Route** (the seeded owner's restaurant) so the order lands in the partner dashboard — confirm it there, then accept and complete it in the delivery app, and watch the customer's status and live driver map update over SSE.
 
 ---
 
