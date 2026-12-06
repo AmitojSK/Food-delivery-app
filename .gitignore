@@ -2,10 +2,14 @@ target/
 .idea/
 .vscode/
 *.iml
+.project
+.classpath
+.settings/
 *.log
 .env
 .DS_Store
 demo-credentials.txt
 DEPLOYMENT_HANDOFF.md
+SESSION-HANDOFF.md
 LEARNINGS.md
 SEQUENCE_DIAGRAM.md
