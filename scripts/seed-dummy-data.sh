@@ -35,7 +35,7 @@ set -uo pipefail
 GATEWAY_URL="${GATEWAY_URL:-https://api-gateway-3nle.onrender.com}"
 ADMIN_EMAIL="${ADMIN_EMAIL:-admin@fooddelivery.local}"
 ADMIN_PASSWORD="${ADMIN_PASSWORD:?ADMIN_PASSWORD must be set}"
-DEMO_PASSWORD="${DEMO_PASSWORD:-FoodDemo2026!}"
+DEMO_PASSWORD="${DEMO_PASSWORD:-FoodDemo!Live}"
 CREDS_FILE="${CREDS_FILE:-demo-credentials.txt}"
 SEED_ORDERS="${SEED_ORDERS:-1}"
 
