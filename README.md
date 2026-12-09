@@ -8,7 +8,11 @@ The interesting parts are not the CRUD — they are the transactional outbox/inb
 
 ## Live demo
 
-📺 **[Watch the demo walkthrough](https://youtu.be/SqeVmL91Pso)** — the full order-to-delivery flow end to end, no cold-start wait.
+**📺 Demo walkthrough** — the full order-to-delivery flow end to end, no cold-start wait:
+
+<a href="https://youtu.be/SqeVmL91Pso">
+  <img src="docs/demo-thumbnail.jpg" alt="Watch the demo walkthrough" width="640">
+</a>
 
 | Application | URL | Login |
 |---|---|---|
