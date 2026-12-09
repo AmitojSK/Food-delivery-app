@@ -101,10 +101,10 @@ ADMIN_TOKEN=$(login "$ADMIN_EMAIL" "$ADMIN_PASSWORD")
 # ---------------------------------------------------------------------------
 # Restaurants (one owner each). Fields: name|cuisine|street|city|state|postal|ownerFirst|ownerLast|ownerEmail
 REST=(
-  "Tandoori Nights|North Indian|48 Connaught Place|New Delhi|Delhi|110001|Aarav|Kapoor|aarav.owner@fooddelivery.local"
-  "Dosa Diaries|South Indian|22 Mount Road|Chennai|Tamil Nadu|600002|Lakshmi|Nair|lakshmi.owner@fooddelivery.local"
-  "Pizza Fellas|Italian|7 Linking Road|Mumbai|Maharashtra|400050|Marco|Dsouza|marco.owner@fooddelivery.local"
-  "Wok & Roll|Chinese|91 Banjara Hills|Hyderabad|Telangana|500034|Chen|Wei|chen.owner@fooddelivery.local"
+  "Tandoori Nights|North Indian|12 Koramangala 5th Block|Bengaluru|Karnataka|560095|Aarav|Kapoor|aarav.owner@fooddelivery.local"
+  "Dosa Diaries|South Indian|45 Jayanagar 4th Block|Bengaluru|Karnataka|560011|Lakshmi|Nair|lakshmi.owner@fooddelivery.local"
+  "Pizza Fellas|Italian|7 Indiranagar 100 Feet Road|Bengaluru|Karnataka|560038|Marco|Dsouza|marco.owner@fooddelivery.local"
+  "Wok & Roll|Chinese|91 Whitefield Main Road|Bengaluru|Karnataka|560066|Chen|Wei|chen.owner@fooddelivery.local"
   "Burger Bay|American|15 Church Street|Bengaluru|Karnataka|560001|Nadia|Khan|nadia.owner@fooddelivery.local"
 )
 
