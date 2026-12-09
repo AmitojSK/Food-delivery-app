@@ -8,6 +8,8 @@ The interesting parts are not the CRUD — they are the transactional outbox/inb
 
 ## Live demo
 
+📺 **[Watch the demo walkthrough](https://youtu.be/SqeVmL91Pso)** — the full order-to-delivery flow end to end, no cold-start wait.
+
 | Application | URL | Login |
 |---|---|---|
 | Customer app | https://food-delivery-ui-n8c3.onrender.com | Register fresh, or **Continue with Google / GitHub** |
